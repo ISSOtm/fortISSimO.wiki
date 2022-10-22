@@ -9,7 +9,7 @@ Sample playback    | External[<sup>[1]</sup>](#external-sfx) | External[<sup>[1]
 Available features | ★★★☆☆                                | ★★★☆☆                                | ★★★★★                   | ★★★★☆                        | ★★☆☆☆           | ★★★☆☆           | ★☆☆☆☆                       | ★★★☆☆
 RGBDS support?     | ✅                                      | ✅                                      | ✅                         | ✅[<sup>[2]</sup>](#vgm--rgbds) | ✅            | ✅             | ✅                             | ✅ (blob)
 GBDK support?      | ✅                                      | ✅                                      | ❌                         | ✅                              | ❌            | ❌             | ✅[<sup>[3]</sup>](#gbt--gbdk) | ❌
-Maintained?        | ✅                                      | ✅                                      | ???                        | ✅                              | ❌             | ❌            | ❌                             | ❌
+Maintained?        | ✅                                      | ✅                                      | ✅                         | ✅                              | ❌             | ❌            | ❌                             | ❌
 
 [fortISSimO]: https://github.com/ISSOtm/fortISSimO
 [hUGEDriver]: https://github.com/SuperDisk/hUGEDriver
