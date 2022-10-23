@@ -1,16 +1,16 @@
-&nbsp;             | [fortISSimO]                            | [hUGEDriver]                            | [lsdpack]                  | [VGM player]                     | [GBMod]                                 | [DevSoundLite]                          | [GBT Player]                   | [Carillon]
--------------------|-----------------------------------------|-----------------------------------------|----------------------------|----------------------------------|-----------------------------------------|-----------------------------------------|--------------------------------|-----------
-Fast?              | ★★★★☆                                | ★★★☆☆                                | ★★★★★                   | ★★★★★                        | ★★★★☆                                | ★★★☆☆                                | ★★★☆☆                       | ★★★★☆
-Small?             | ★★★★☆                                | ★★★☆☆                                | ???                        | ???                              | ★★☆☆☆                                | ★★★★☆                               | ???                            | ★★★☆☆
-Small songs?       | ★★★☆☆                                | ★★★☆☆                                | ★★☆☆☆                   | ★☆☆☆☆                        | ★★★☆☆                                | ★★★★★                                | ???                            | ★★★☆☆
-Composition        | [hUGETracker]                           | [hUGETracker]                           | [LSDj]                     | [DefleMask]                      | Any XM tracker                          | Text-based                              | Any MOD tracker                | GB ROM
-SFX support        | External[<sup>[1]</sup>](#external-sfx) | External[<sup>[1]</sup>](#external-sfx) | ❌                         | ❌                               | External[<sup>[1]</sup>](#external-sfx) | External[<sup>[1]</sup>](#external-sfx) | ❌                             | ✅ (FX Hammer)
-Sample playback    | External[<sup>[1]</sup>](#external-sfx) | External[<sup>[1]</sup>](#external-sfx) | ✅                         | ❌                               | External[<sup>[1]</sup>](#external-sfx) | External[<sup>[1]</sup>](#external-sfx) | ❌                             | ✅
-License            | Public domain                           | Public domain                           | GPL v2.0 or later          | MIT license                      | MIT license                             | MIT license                             | MIT license                    | ⚠ None
-Available features | ★★★☆☆                                | ★★★☆☆                                | ★★★★★                   | ★★★★☆                        | ★★☆☆☆                                | ★★★☆☆                                | ★☆☆☆☆                       | ★★★☆☆
-RGBDS support?     | ✅                                      | ✅                                      | ✅                         | ✅[<sup>[2]</sup>](#vgm--rgbds) | ✅                                      | ✅                                      | ✅                             | ✅ (blob)
-GBDK support?      | ✅                                      | ✅                                      | ❌                         | ✅                              | ❌                                      | ❌                                      | ✅[<sup>[3]</sup>](#gbt--gbdk) | ❌
-Maintained?        | ✅                                      | ✅                                      | ✅                         | ✅                              | ❌                                      | ❌                                      | ❌                             | ❌
+&nbsp;             | [fortISSimO]                            | [hUGEDriver]                            | [lsdpack]                  | [VGM player]                     | [GBMod]                                 | [DevSoundLite]                          | [GBT Player]                   | [Carillon] | [Trackerboy engine]
+-------------------|-----------------------------------------|-----------------------------------------|----------------------------|----------------------------------|-----------------------------------------|-----------------------------------------|--------------------------------|-----------|-----------
+Fast?              | ★★★★☆                                | ★★★☆☆                                | ★★★★★                   | ★★★★★                        | ★★★★☆                                | ★★★☆☆                                | ★★★☆☆                       | ★★★★☆                       | ???
+Small?             | ★★★★☆                                | ★★★☆☆                                | ???                        | ???                              | ★★☆☆☆                                | ★★★★☆                               | ???                            | ★★★☆☆         | ???
+Small songs?       | ★★★☆☆                                | ★★★☆☆                                | ★★☆☆☆                   | ★☆☆☆☆                        | ★★★☆☆                                | ★★★★★                                | ???                            | ★★★☆☆     | ???
+Composition        | [hUGETracker]                           | [hUGETracker]                           | [LSDj]                     | [DefleMask]                      | Any XM tracker                          | Text-based                              | Any MOD tracker                | GB ROM | [Trackerboy]
+SFX support        | External[<sup>[1]</sup>](#external-sfx) | External[<sup>[1]</sup>](#external-sfx) | ❌                         | ❌                               | External[<sup>[1]</sup>](#external-sfx) | External[<sup>[1]</sup>](#external-sfx) | ❌                             | ✅ (FX Hammer) | ???
+Sample playback    | External[<sup>[1]</sup>](#external-sfx) | External[<sup>[1]</sup>](#external-sfx) | ✅                         | ❌                               | External[<sup>[1]</sup>](#external-sfx) | External[<sup>[1]</sup>](#external-sfx) | ❌                             | ✅ | ???
+License            | Public domain                           | Public domain                           | GPL v2.0 or later          | MIT license                      | MIT license                             | MIT license                             | MIT license                    | ⚠ None           | MIT license     
+Available features | ★★★☆☆                                | ★★★☆☆                                | ★★★★★                   | ★★★★☆                        | ★★☆☆☆                                | ★★★☆☆                                | ★☆☆☆☆                       | ★★★☆☆                       | ★★★☆☆
+RGBDS support?     | ✅                                      | ✅                                      | ✅                         | ✅[<sup>[2]</sup>](#vgm--rgbds) | ✅                                      | ✅                                      | ✅                             | ✅ (blob)                                      | ✅  
+GBDK support?      | ✅                                      | ✅                                      | ❌                         | ✅                              | ❌                                      | ❌                                      | ✅[<sup>[3]</sup>](#gbt--gbdk) | ❌ | ❌
+Maintained?        | ✅                                      | ✅                                      | ✅                         | ✅                              | ❌                                      | ❌                                      | ❌                             | ❌                             | ✅  
 
 [fortISSimO]: https://github.com/ISSOtm/fortISSimO
 [hUGEDriver]: https://github.com/SuperDisk/hUGEDriver
@@ -20,10 +20,12 @@ Maintained?        | ✅                                      | ✅             
 [DevSoundLite]: https://github.com/DevEd2/DevSoundLite
 [GBT Player]: https://github.com/AntonioND/gbt-player
 [Carillon]: https://www.pouet.net/prod.php?which=17337
+[Trackerboy engine]: https://github.com/stoneface86/tbengine
 
 [hUGETracker]: https://github.com/SuperDisk/hUGETracker
 [LSDj]: https://www.littlesounddj.com
 [DefleMask]: https://www.deflemask.com
+[Trackerboy]: https://github.com/stoneface86/trackerboy
 
 ## Notes
 
