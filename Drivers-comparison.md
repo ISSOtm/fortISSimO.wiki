@@ -1,7 +1,7 @@
-&nbsp;             | [fortISSimO]                            | [hUGEDriver]                            | [lsdpack]                  | [VGM player]                     | [GBMod]                                 | [DevSoundLite]                          | [GBT Player]                   | [Carillon] | [Trackerboy engine]
+&nbsp;             | [fortISSimO]                            | [hUGEDriver]                            | [lsdpack]                  | [DGB]                     | [GBMod]                                 | [DevSoundLite]                          | [GBT Player]                   | [Carillon] | [Trackerboy engine]
 -------------------|-----------------------------------------|-----------------------------------------|----------------------------|----------------------------------|-----------------------------------------|-----------------------------------------|--------------------------------|-----------|-----------
 Fast?              | ★★★★☆                                | ★★★☆☆                                | ★★★★★                   | ★★★★★                        | ★★★★☆                                | ★★★☆☆                                | ★★★☆☆                       | ★★★★☆                       | ???
-Small?             | ★★★★☆                                | ★★★☆☆                                | ???                        | ???                              | ★★☆☆☆                                | ★★★★☆                               | ★★★★☆                            | ★★★☆☆         | ???
+Small?             | ★★★★☆                                | ★★★☆☆                                | ???                      | ★★★★☆                        | ★★☆☆☆                                | ★★★★☆                               | ★★★★☆                            | ★★★☆☆         | ???
 Small songs?       | ★★★☆☆                                | ★★★☆☆                                | ★★☆☆☆                   | ★☆☆☆☆                        | ★★★☆☆                                | ★★★★★                                | ???                            | ★★★☆☆     | ???
 Composition        | [hUGETracker]                           | [hUGETracker]                           | [LSDj]                     | [DefleMask]                      | Any XM tracker                          | Text-based (Custom bytecode) | Any MOD tracker                | GB ROM | [Trackerboy]
 SFX support        | External[<sup>[1]</sup>](#external-sfx) | External[<sup>[1]</sup>](#external-sfx) | ❌                         | ❌                               | External[<sup>[1]</sup>](#external-sfx) | External[<sup>[1]</sup>](#external-sfx) | External[<sup>[1]</sup>](#external-sfx) | ✅ (FX Hammer) | ???
@@ -14,7 +14,7 @@ Maintained?        | ✅                                      | ✅             
 
 [fortISSimO]: https://github.com/ISSOtm/fortISSimO
 [hUGEDriver]: https://github.com/SuperDisk/hUGEDriver
-[VGM player]: https://github.com/Pegmode/Deflemask-GB-Engine
+[DGB]: https://github.com/Pegmode/Deflemask-GB-Engine
 [lsdpack]: https://github.com/jkotlinski/lsdpack
 [GBMod]: https://github.com/DevEd2/GBMod
 [DevSoundLite]: https://github.com/DevEd2/DevSoundLite
