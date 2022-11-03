@@ -8,7 +8,7 @@ SFX support        | External[<sup>[1]</sup>](#external-sfx) | External[<sup>[1]
 Sample playback    | External[<sup>[1]</sup>](#external-sfx) | External[<sup>[1]</sup>](#external-sfx) | ✅                         | ❌                               | External[<sup>[1]</sup>](#external-sfx) | External[<sup>[1]</sup>](#external-sfx) | ❌                             | ✅
 License            | Public domain                           | Public domain                           | GPL v2.0 or later          | MIT license                      | MIT license                             | MIT license                             | MIT license                    | ⚠ None         
 Available features | ★★★☆☆                                | ★★★☆☆                                | ★★★★★                   | ★★★★☆                        | ★★☆☆☆                                | ★★★☆☆                                | ★☆☆☆☆                       | ★★★☆☆                      
-RGBDS support?     | ✅                                      | ✅                                      | ✅                         | ✅[<sup>[2]</sup>](#vgm--rgbds) | ✅                                      | ✅                                      | ✅                             | ✅ (blob)                                
+RGBDS support?     | ✅                                      | ✅                                      | ✅                         | ✅[<sup>[2]</sup>](#dgb--rgbds) | ✅                                      | ✅                                      | ✅                             | ✅ (blob)                                
 GBDK support?      | ✅                                      | ✅                                      | ❌                         | ✅                              | ❌                                      | ❌                                      | ✅[<sup>[3]</sup>](#gbt--gbdk) | ✅ (blob) 
 Maintained?        | ✅                                      | ✅                                      | ✅                         | ✅                              | ❌                                      | ❌                                      | ❌                             | ❌                 
 
@@ -32,7 +32,7 @@ Maintained?        | ✅                                      | ✅             
 
 The drivers support dynamically "releasing" channels, which can then be used with any SFX and/or sample playback engine.
 
-### VGM + RGBDS
+### DGB + RGBDS
 
 Please refer [to this page](https://github.com/Pegmode/Deflemask-GB-Engine/wiki/Including-this-in-your-game-boy-ASM-project).
 
