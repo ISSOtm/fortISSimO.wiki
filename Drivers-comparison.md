@@ -5,11 +5,11 @@ Small?          | ★★★★☆                      | ★★★☆☆        
 Small songs?    | ★★★☆☆                      | ★★★☆☆                        | ★★★☆☆                       | ★★☆☆☆          | ★☆☆☆☆                 | ★★★☆☆                       | ★★★★★                      | ★★★★★                      | ???                          | ★★★☆☆     
 Composition     | [hUGETracker]                | [hUGETracker]                 | [Game Boy Tracker]            | [LSDj]           | [DefleMask]            | Any XM tracker               | Text-based (Custom bytecode) | Text-based (Custom bytecode) | Any MOD tracker              | GB ROM
 SFX support     | External[<sup>[1]</sup>][n1] | External[<sup>[1]</sup>][n1]  | ✅                            | ❌               | ❌                     | External[<sup>[1]</sup>][n1] | External[<sup>[1]</sup>][n1] | External[<sup>[1]</sup>][n1] | External[<sup>[1]</sup>][n1] | ✅ (FX Hammer)
-Sample playback | External[<sup>[1]</sup>][n1] | External[<sup>[1]</sup>][n1]  | External[<sup>[1]</sup>][n1]  | ✅               | ❌                     | External[<sup>[1]</sup>][n1] | External[<sup>[1]</sup>][n1] | ✅[<sup>[4]</sup>][n4]       | ❌                          | ✅
+Sample playback | External[<sup>[1]</sup>][n1] | External[<sup>[1]</sup>][n1]  | ✅[<sup>[2]</sup>][n2]         | ✅               | ❌                     | External[<sup>[1]</sup>][n1] | External[<sup>[1]</sup>][n1] | ✅[<sup>[2]</sup>][n2]       | ❌                          | ✅
 License         | Public domain                | Public domain                 | MIT license                   | GPL 2.0 or later | MIT license            | MIT license                  | MIT license                  | MIT license                  | MIT license                  | ⚠ None
 Feature set     | ★★★☆☆                      | ★★★☆☆                        | ★★★★☆                        | ★★★★★           | ★★★★☆                | ★★☆☆☆                       | ★★★☆☆                      | ★★★★☆                      | ★☆☆☆☆                       | ★★★☆☆
-RGBDS support?  | ✅                           | ✅                            | ✅[<sup>[2]</sup>][n2]        | ✅               | ✅[<sup>[3]</sup>][n3] | ✅                           | ✅                           | ✅                          | ✅                           | ✅ (blob)
-GBDK support?   | ✅                           | ✅                            | ❌                            | ❌               | ✅                     | ❌                           | ❌                           | ❌                          | ✅[<sup>[5]</sup>][h5]       | ✅ (blob) 
+RGBDS support?  | ✅                           | ✅                            | ✅[<sup>[3]</sup>][n3]        | ✅               | ✅[<sup>[4]</sup>][n4] | ✅                           | ✅                           | ✅                          | ✅                           | ✅ (blob)
+GBDK support?   | ✅                           | ✅                            | ❌                            | ❌               | ✅                     | ❌                           | ❌                           | ❌                          | ✅[<sup>[5]</sup>][n5]       | ✅ (blob) 
 Maintained?     | ✅                           | ✅                            | ✅                            | ✅               | ✅                     | ❌                           | ❌                           | ✅                          | ❌                           | ❌
 
 [fortISSimO]: https://github.com/ISSOtm/fortISSimO
@@ -32,14 +32,18 @@ Maintained?     | ✅                           | ✅                           
 ## Notes
 
 [n1]: #external-sfx
-[n2]: #gbss--rgbds
-[n3]: #dgb--rgbds
-[n4]: #devsound-x-samples
-[h5]: #gbt--gbdk
+[n2]: #gbss-and-devsound-x-samples
+[n3]: #gbss--rgbds
+[n4]: #dgb--rgbds
+[n5]: #gbt--gbdk
 
 ### External SFX
 
 The drivers support dynamically "releasing" channels, which can then be used with any SFX and/or sample playback engine.
+
+### GBSS and DevSound X samples
+
+GBSoundSystem and DevSound X internally support playing back 1920 Hz samples. If a higher sample rate is needed, they additionally support external sample engines.
 
 ### GBSS + RGBDS
 
@@ -48,10 +52,6 @@ The drivers support dynamically "releasing" channels, which can then be used wit
 ### DGB + RGBDS
 
 Please refer [to this page](https://github.com/Pegmode/Deflemask-GB-Engine/wiki/Including-this-in-your-game-boy-ASM-project).
-
-### DevSound X samples
-
-DevSound X internally supports playing back 1920hz samples. If a higher sample rate is needed, it additionally supports external sample engines.
 
 ### GBT + GBDK
 
