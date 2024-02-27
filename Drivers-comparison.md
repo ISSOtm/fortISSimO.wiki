@@ -10,7 +10,7 @@ License         | Public domain                | Public domain                 |
 Feature set     | ★★★☆☆                      | ★★★☆☆                        | ★★★★☆                        | ★★★★★           | ★★★★☆                | ★★☆☆☆                       | ★★★☆☆                      | ★★★★☆                      | ★☆☆☆☆                       | ★★★☆☆
 RGBDS support?  | ✅                           | ✅                            | ✅[<sup>[3]</sup>][n3]        | ✅               | ✅[<sup>[4]</sup>][n4] | ✅                           | ✅                           | ✅                          | ✅                           | ✅ (blob)
 GBDK support?   | ✅                           | ✅                            | ❌                            | ❌               | ✅                     | ❌                           | ❌                           | ❌                          | ✅[<sup>[5]</sup>][n5]       | ✅ (blob) 
-Maintained?     | ✅                           | ✅                            | ✅                            | ✅               | ✅                     | ❌                           | ❌                           | ✅                          | ❌                           | ❌
+Maintained?     | ✅                           | ✅                            | ✅                            | ✅               | ✅                     | ✅                           | ❌                           | ✅                          | ❌                           | ❌
 
 [fortISSimO]: https://github.com/ISSOtm/fortISSimO
 [hUGEDriver]: https://github.com/SuperDisk/hUGEDriver
