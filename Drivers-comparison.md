@@ -28,7 +28,7 @@ Maintained?     | ✅                           | ✅                           
 [LSDj]: https://www.littlesounddj.com
 [DefleMask]: https://www.deflemask.com
 [Trackerboy]: https://github.com/stoneface86/trackerboy
-[MMLGB (GBDK)]: https://github.com/SimonLarsen/mmlgb
+[MMLGB (GBDK)]: https://github.com/potatoteto/mmlgb
 [MMLGB (RGBDS)]: https://github.com/Imanolea/mmlgb
 
 ## Notes
